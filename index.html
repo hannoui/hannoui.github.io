@@ -4,23 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aiesyah Hannani | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <div class="bg-blob bg-blob-1"></div>
-  <div class="bg-blob bg-blob-2"></div>
-  <div class="bg-blob bg-blob-3"></div>
-  <div class="bg-blob bg-blob-4"></div>
-  <div class="bg-blob bg-blob-5"></div>
-  <div class="bg-blob bg-blob-6"></div>
-  <div class="bg-blob bg-blob-7"></div>
-  <div class="bg-blob bg-blob-8"></div>
-
   <!-- NAVBAR -->
-  <header>
+  <header class="site-header">
     <nav class="navbar">
-      <a href="#home" class="logo">Aiesyah</a>
+      <a href="#home" class="logo">Aiesyah<span>.</span></a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -28,83 +22,133 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#certificates">Certificates</a></li>
-        <li><a href="#contact">Contact</a></li>
       </ul>
+      <a href="#contact" class="btn btn-outline nav-cta">Contact</a>
     </nav>
   </header>
 
-  <!-- HERO SECTION -->
+  <main>
+
+  <!-- HERO -->
   <section id="home" class="hero">
-    <div class="hero-content">
-      <p class="intro">Hello, I’m</p>
-      <h1>Aiesyah Hannani</h1>
-      <h3>Computer Science Student</h3>
-      <p class="hero-text">
-        Passionate about AI, web development, system development and software engineering, with a side focus on game development. I enjoy learning new technologies and building projects that combine creativity, problem-solving, and real-world usefulness.
-      </p>
+    <div class="hero-word" aria-hidden="true">PORTFOLIO</div>
 
-      <div class="hero-buttons">
-        <a href="#projects" class="btn primary-btn">View Projects</a>
-        <a href="#contact" class="btn secondary-btn">Contact Me</a>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="hello">Hello, I'm</p>
+        <h1>Aiesyah<br />Hannani</h1>
+        <p class="role">Computer Science Student &amp; Aspiring Developer</p>
+        <p class="hero-text">
+          Passionate about AI, web development, system development and software engineering, with a side
+          focus on game development. I enjoy learning new technologies and building projects that combine
+          creativity, problem-solving, and real-world usefulness.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View Projects <span aria-hidden="true">→</span></a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
       </div>
-    </div>
 
-    <div class="hero-card">
-      <img src="images/aiesyah portfolio.jpg" alt="Aiesyah Hannani" class="profile-image" />
-      <h3>Aspiring Developer</h3>
-      <p>Web Development • AI • Software Development • Game Development</p>
+      <div class="hero-visual">
+        <div class="hero-photo cutout">
+          <img src="images/hero-cutout.png" alt="Aiesyah Hannani" />
+        </div>
+        <span class="badge badge-1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/laravel/laravel-original.svg" alt="" /> Laravel</span>
+        <span class="badge badge-2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vuejs/vuejs-original.svg" alt="" /> Vue.js</span>
+        <span class="badge badge-3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" /> Python</span>
+        <span class="badge badge-4"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="" /> MySQL</span>
+      </div>
     </div>
   </section>
 
   <!-- ABOUT -->
   <section id="about" class="section">
-    <h2 class="section-title">About Me</h2>
-    <div class="about-box">
-      <p>
-        I am a Bachelor of Computer Science student at UiTM with interests in
-        web development, artificial intelligence, and multimedia-based
-        systems. During my internship at 10 Creative Solutions I worked on a full-stack
-        Laravel and Vue.js system. I enjoy learning new technologies and building projects that combine
-        creativity, problem-solving, and real-world usefulness.
+    <div class="section-head">
+      <span class="eyebrow">About me</span>
+      <h2>Who I am</h2>
+    </div>
+    <div class="about-grid">
+      <p class="about-text">
+        I am a Bachelor of Computer Science student at UiTM with interests in web development, artificial
+        intelligence, and multimedia-based systems. During my internship at 10 Creative Solutions I worked on
+        a full-stack Laravel and Vue.js system. I enjoy learning new technologies and building projects that
+        combine creativity, problem-solving, and real-world usefulness.
       </p>
+      <dl class="info-card">
+        <div><dt>Studying</dt><dd>Bachelor of Computer Science, UiTM Jasin</dd></div>
+        <div><dt>Internship</dt><dd>10 Creative Solutions Sdn Bhd</dd></div>
+        <div><dt>Interests</dt><dd>Web, AI, Software &amp; Game Development</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:esyannani@gmail.com">esyannani@gmail.com</a></dd></div>
+      </dl>
     </div>
   </section>
 
   <!-- SKILLS -->
   <section id="skills" class="section">
-    <h2 class="section-title">Skills</h2>
+    <div class="section-head">
+      <span class="eyebrow">What I use</span>
+      <h2>Skills &amp; Technologies</h2>
+    </div>
 
-    <div class="skills-container">
-      <div class="skill-card">
-        <h3>Programming</h3>
-        <p>Python, Java, HTML, CSS, JavaScript, PHP, SQL</p>
+    <div class="skills-layout">
+      <div class="skill-group">
+        <h3>Languages</h3>
+        <div class="tech-grid">
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" /></span>Python</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="" /></span>Java</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg" alt="" /></span>PHP</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" /></span>JavaScript</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="" /></span>HTML</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="" /></span>CSS</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="" /></span>SQL</div>
+        </div>
       </div>
 
-      <div class="skill-card">
+      <div class="skill-group">
+        <h3>Frameworks &amp; Databases</h3>
+        <div class="tech-grid">
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/laravel/laravel-original.svg" alt="" /></span>Laravel</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vuejs/vuejs-original.svg" alt="" /></span>Vue.js</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg" alt="" /></span>Bootstrap</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="" /></span>MySQL</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mariadb/mariadb-original.svg" alt="" /></span>MariaDB</div>
+        </div>
+      </div>
+
+      <div class="skill-group">
         <h3>Tools</h3>
-        <p>VS Code, Jupyter Notebook, XAMPP, MySQL, MariaDB, Git, GitHub, Forgejo, Claude Code, Canva</p>
+        <div class="tech-grid">
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="" /></span>VS Code</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="" /></span>Git</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="" /></span>GitHub</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jupyter/jupyter-original.svg" alt="" /></span>Jupyter</div>
+          <div class="tech"><span class="tech-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/canva/canva-original.svg" alt="" /></span>Canva</div>
+        </div>
+        <div class="chips">
+          <span>XAMPP</span><span>Forgejo</span><span>Claude Code</span>
+        </div>
       </div>
 
-      <div class="skill-card">
-        <h3>Frameworks</h3>
-        <p>Laravel, Vue.js, Bootstrap</p>
-      </div>
-
-      <div class="skill-card">
+      <div class="skill-group">
         <h3>Areas of Interest</h3>
-        <p>Web Development, Database, Software Development, AI, Machine Learning, UI Design</p>
+        <div class="chips">
+          <span>Web Development</span><span>Database</span><span>Software Development</span>
+          <span>AI</span><span>Machine Learning</span><span>UI Design</span>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- PROJECTS -->
   <section id="projects" class="section">
-    <h2 class="section-title">Projects</h2>
+    <div class="section-head">
+      <span class="eyebrow">Selected work</span>
+      <h2>Projects</h2>
+    </div>
 
-    <div class="projects-container">
-
-      <div class="project-card">
-        <span class="project-type">Internship Project</span>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-top"><span class="project-num">01</span><span class="project-type">Internship Project</span></div>
         <h3>MEAS – Multi-Event Attendance System</h3>
         <p>
           A web system for running company events: event setup, guest registration and invitations,
@@ -112,225 +156,210 @@
           certificates, lucky draw and room booking, with role-based access. Built at 10 Creative Solutions
           with a senior developer, using AI-assisted development, testing and feedback rounds.
         </p>
-        <div class="tags">
-          <span>Laravel</span>
-          <span>Vue.js</span>
-          <span>MySQL</span>
-          <span>Bootstrap</span>
-          <span>Git</span>
-        </div>
-      </div>
+        <div class="tags"><span>Laravel</span><span>Vue.js</span><span>MySQL</span><span>Bootstrap</span><span>Git</span></div>
+      </article>
 
-      <div class="project-card">
-        <span class="project-type">Final Year Project</span>
+      <article class="project-card">
+        <div class="project-top"><span class="project-num">02</span><span class="project-type">Final Year Project</span></div>
         <h3>BinBuddy Waste Classification System</h3>
         <p>
-          An AI-based project that detects and classifies recyclable waste using
-          deep learning models to support better waste management.
+          An AI-based project that detects and classifies recyclable waste using deep learning models to
+          support better waste management.
         </p>
-        <div class="tags">
-          <span>Python</span>
-          <span>AI</span>
-          <span>YOLOv8</span>
-          <span>ResNet</span>
-        </div>
-      </div>
+        <div class="tags"><span>Python</span><span>AI</span><span>YOLOv8</span><span>ResNet</span></div>
+      </article>
 
-      <div class="project-card">
-        <span class="project-type">Dynamic Web Application Project</span>
+      <article class="project-card">
+        <div class="project-top"><span class="project-num">03</span><span class="project-type">Dynamic Web Application</span></div>
         <h3>Sweet Crumbs Online Bakery Ordering System</h3>
         <p>
-          A web-based bakery ordering and pickup system that allows customers to browse products,
-          add items to cart, select pickup slots, place orders, and track order status. The admin
-          side supports product management, order management, pickup slot management, and sales reports.
+          A web-based bakery ordering and pickup system that allows customers to browse products, add items
+          to cart, select pickup slots, place orders, and track order status. The admin side supports product
+          management, order management, pickup slot management, and sales reports.
         </p>
-    <div class="tags">
-      <span>PHP</span>
-      <span>MySQL</span>
-      <span>HTML</span>
-      <span>CSS</span>
-      <span>JavaScript</span>
-    </div>
-  </div>
+        <div class="tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      </article>
 
-      <div class="project-card">
-        <span class="project-type">Game Development Project</span>
+      <article class="project-card">
+        <div class="project-top"><span class="project-num">04</span><span class="project-type">Game Development</span></div>
         <h3>Little Hero Hospital</h3>
         <p>
-          An educational healthcare-themed game designed to teach about basic healthcare concepts through 
-          interactive gameplay, where players may complete tasks, follow instructions, and experience 
+          An educational healthcare-themed game designed to teach about basic healthcare concepts through
+          interactive gameplay, where players may complete tasks, follow instructions, and experience
           hospital-related activities in a fun and engaging way.
         </p>
-        <div class="tags">
-          <span>Construct 3</span>
-          <span>Game Development</span>
-          <span>Healthcare</span>
-          <span>Educational Game</span>
-        </div>
-      </div>
-
+        <div class="tags"><span>Construct 3</span><span>Game Development</span><span>Healthcare</span><span>Educational Game</span></div>
+      </article>
     </div>
   </section>
 
- <!-- EXTRACURRICULAR -->
-<section id="experience" class="section">
-  <h2 class="section-title">Experience Timeline</h2>
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="section-head">
+      <span class="eyebrow">Where I've been</span>
+      <h2>Experience</h2>
+    </div>
 
-  <div class="timeline">
-    <div class="timeline-item">
-      <div class="timeline-image">
+    <div class="timeline">
+      <article class="timeline-item">
         <img src="images/intern1.jpg" alt="10 Creative Solutions Sdn Bhd" />
-        <div class="timeline-overlay">10 Creative Solutions Sdn Bhd</div>
-      </div>
-      <div class="timeline-content">
-        <span class="timeline-date">Sep 2026 - Dec 2026</span>
-        <h3>Intern, 10 Creative Solutions Sdn Bhd</h3>
-        <p>Internship at 10 Creative Solutions Sdn Bhd from 7th September 2026. Worked on MEAS, a multi-event attendance system built with Laravel and Vue.js, covering features, testing, user feedback rounds and releases through pull requests.</p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-image">
-        <img src="images/tauliah.JPG" alt="Majlis Pentauliahan Leftenan Muda Kesatria" />
-        <div class="timeline-overlay">Majlis Pentauliahan Leftenan Muda Kesatria</div>
-      </div>
-      <div class="timeline-content">
-        <span class="timeline-date">2026</span>
-        <h3>Majlis Pentauliahan Leftenan Muda Kesatria</h3>
-        <p>Took on the officer rank of Leftenan Muda within Kesatria, taking greater responsibility in leading and mentoring fellow members.</p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-image">
-        <img src="images/biro2.JPG" alt="Academic Bureau" />
-        <div class="timeline-overlay">Academic Bureau Member</div>
-      </div>
-      <div class="timeline-content">
-        <span class="timeline-date">2026</span>
-        <h3>Academic Bureau Member</h3>
-        <p>Part of Komander Kesatria Representative Council UiTM Jasin. Supported academic-related activities, organization programs, documentation, and coordination.</p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-image">
-        <img src="images/outrec1.JPG" alt="Outdoor Recreation 1" class="outrec-photo" />
-        <div class="timeline-overlay">Outdoor Recreation 1</div>
-      </div>
-      <div class="timeline-content">
-        <span class="timeline-date">2026</span>
-        <h3>Outdoor Recreation Practitioner</h3>
-        <p>Participated in outdoor activities involving survival skills, teamwork, discipline, and physical endurance with leadership experience.</p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-image">
-        <img src="images/protocol2.jpg" alt="Protocol Committee" />
-        <div class="timeline-overlay">Protocol Committee</div>
-      </div>
-      <div class="timeline-content">
-        <span class="timeline-date">2026</span>
-        <h3>Protocol Committee Member</h3>
-        <p>Managed event protocol and guest reception for ceremonies, coordinating speaker support and venue preparation.</p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-image">
-        <img src="images/prihatin1.jpg" alt="Event Facilitator" />
-        <div class="timeline-overlay">Event Facilitator</div>
-      </div>
-      <div class="timeline-content">
-        <span class="timeline-date">2026</span>
-        <h3>Event Facilitator</h3>
-        <p>Managed event flow for university and community programs, guided participants, and ensured smooth execution of activities.</p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-image">
-        <img src="images/classrep.jpg" alt="Class Representative" />
-        <div class="timeline-overlay">Class Representative</div>
-      </div>
-      <div class="timeline-content">
-        <span class="timeline-date">2023 - 2026</span>
-        <h3>Class Representative</h3>
-        <p>Class representative for course group for 3 years straight in UiTM Jasin. Bridged communication between lecturers and classmates for academic updates and class coordination.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-  <section id="education" class="section">
-    <h2 class="section-title">Education Timeline</h2>
-    <div class="education-timeline">
-      <div class="education-card">
-        <div class="education-image">
-          <img src="images/uitm.jpg" alt="UiTM Jasin" />
-          <div class="timeline-overlay">UiTM Jasin</div>
+        <div class="timeline-content">
+          <span class="date">Sep 2026 – Dec 2026</span>
+          <h3>Intern, 10 Creative Solutions Sdn Bhd</h3>
+          <p>Internship at 10 Creative Solutions Sdn Bhd from 7th September 2026. Worked on MEAS, a multi-event attendance system built with Laravel and Vue.js, covering features, testing, user feedback rounds and releases through pull requests.</p>
         </div>
-        <div class="education-content">
-          <span class="timeline-date">2024 - Present</span>
+      </article>
+
+      <article class="timeline-item">
+        <img src="images/tauliah.JPG" alt="Majlis Pentauliahan Leftenan Muda Kesatria" />
+        <div class="timeline-content">
+          <span class="date">2026</span>
+          <h3>Majlis Pentauliahan Leftenan Muda Kesatria</h3>
+          <p>Took on the officer rank of Leftenan Muda within Kesatria, taking greater responsibility in leading and mentoring fellow members.</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <img src="images/biro2.JPG" alt="Academic Bureau" />
+        <div class="timeline-content">
+          <span class="date">2026</span>
+          <h3>Academic Bureau Member</h3>
+          <p>Part of Komander Kesatria Representative Council UiTM Jasin. Supported academic-related activities, organization programs, documentation, and coordination.</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <img src="images/outrec1.JPG" alt="Outdoor Recreation" />
+        <div class="timeline-content">
+          <span class="date">2026</span>
+          <h3>Outdoor Recreation Practitioner</h3>
+          <p>Participated in outdoor activities involving survival skills, teamwork, discipline, and physical endurance with leadership experience.</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <img src="images/protocol2.jpg" alt="Protocol Committee" />
+        <div class="timeline-content">
+          <span class="date">2026</span>
+          <h3>Protocol Committee Member</h3>
+          <p>Managed event protocol and guest reception for ceremonies, coordinating speaker support and venue preparation.</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <img src="images/prihatin1.jpg" alt="Event Facilitator" />
+        <div class="timeline-content">
+          <span class="date">2026</span>
+          <h3>Event Facilitator</h3>
+          <p>Managed event flow for university and community programs, guided participants, and ensured smooth execution of activities.</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <img src="images/classrep.jpg" alt="Class Representative" />
+        <div class="timeline-content">
+          <span class="date">2023 – 2026</span>
+          <h3>Class Representative</h3>
+          <p>Class representative for course group for 3 years straight in UiTM Jasin. Bridged communication between lecturers and classmates for academic updates and class coordination.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="section-head">
+      <span class="eyebrow">Studies</span>
+      <h2>Education</h2>
+    </div>
+    <div class="education-grid">
+      <article class="edu-card">
+        <img src="images/uitm.jpg" alt="UiTM Jasin" />
+        <div>
+          <span class="date">2024 – Present</span>
           <h3>Bachelor of Computer Science</h3>
           <p>UiTM Jasin. Studying software development, artificial intelligence, database systems, and web development.</p>
         </div>
-      </div>
-      <div class="education-card">
-        <div class="education-image">
-          <img src="images/matriks.jpg" alt="Kolej Matrikulasi Selangor" />
-          <div class="timeline-overlay">Kolej Matrikulasi Selangor</div>
-        </div>
-        <div class="education-content">
-          <span class="timeline-date">2022
-             - 2023</span>
+      </article>
+      <article class="edu-card">
+        <img src="images/matriks.jpg" alt="Kolej Matrikulasi Selangor" />
+        <div>
+          <span class="date">2022 – 2023</span>
           <h3>Secondary Education</h3>
-          <p>Completed secondary studies with a focus on science and mathematics while preparing for higher education.</p>
+          <p>Kolej Matrikulasi Selangor. Completed secondary studies with a focus on science and mathematics while preparing for higher education.</p>
         </div>
-      </div>
+      </article>
     </div>
   </section>
 
   <!-- CERTIFICATES -->
   <section id="certificates" class="section">
-    <h2 class="section-title">Certificates</h2>
-    <div class="certificate-list">
-      <div class="certificate-item">
-        <img src="images/outrec3.JPG" alt="Outdoor Recreation Certificate" class="certificate-image" />
+    <div class="section-head">
+      <span class="eyebrow">Recognition</span>
+      <h2>Certificates &amp; Awards</h2>
+    </div>
+    <div class="cert-grid">
+      <article class="cert-card">
+        <img src="images/outrec3.JPG" alt="Outdoor Recreation Certificate" />
         <h3>Certificate in Outdoor Recreation</h3>
         <p>Completed practical outdoor recreation training focused on navigation, teamwork, and leadership.</p>
-      </div>
-      <div class="certificate-item">
-        <img src="images/arprm1.JPG" alt="Duke of Edinburgh Award" class="certificate-image" />
+      </article>
+      <article class="cert-card">
+        <img src="images/arprm1.JPG" alt="Duke of Edinburgh Award" />
         <h3>Duke of Edinburgh's Award – Bronze</h3>
         <p>Achieved the Bronze Award through service, skill development, physical recreation, and an adventurous journey project.</p>
-      </div>
-      <div class="certificate-item">
-        <img src="images/arprm-silver.jpg" alt="Receiving the Duke of Edinburgh's Award (ARPRM) Silver at the Majlis Pentauliahan, Melaka 2026" class="certificate-image" />
+      </article>
+      <article class="cert-card">
+        <img src="images/arprm-silver.jpg" alt="Receiving the Duke of Edinburgh's Award (ARPRM) Silver at the Majlis Pentauliahan, Melaka 2026" />
         <h3>Duke of Edinburgh's Award (ARPRM) – Silver</h3>
         <p>Received the Silver Award (Anugerah Remaja Perdana Rakan Muda, Tahap Perak) at the Majlis Pentauliahan ARPRM Negeri Melaka, October 2026.</p>
-      </div>
-      <div class="certificate-item">
-        <img src="images/tauliah.JPG" alt="Komander Kesatria Second Lieutenant Commissioning Ceremony" class="certificate-image" />
+      </article>
+      <article class="cert-card">
+        <img src="images/tauliah.JPG" alt="Komander Kesatria Second Lieutenant Commissioning Ceremony" />
         <h3>Komander Kesatria Second Lieutenant Commissioning Ceremony</h3>
         <p>Official certificate of commission as Leftenan Muda (Second Lieutenant), awarded in recognition of leadership and dedication within Kesatria.</p>
-      </div>
+      </article>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="section contact-section">
-    <h2 class="section-title">Contact Me</h2>
-
-    <div class="contact-links">
-      <a href="mailto:esyannani@gmail.com">Email Me</a>
-      <a href="https://github.com/hannoui" target="_blank">GitHub</a>
-      <a href="https://www.linkedin.com/in/aiesyah-hannani-1b0b4b1b6/" target="_blank">LinkedIn</a>
+  <section id="contact" class="section contact">
+    <div class="contact-intro">
+      <span class="eyebrow">Get in touch</span>
+      <h2>Let's work together</h2>
+      <p>Open to opportunities and collaborations. Feel free to reach out.</p>
     </div>
+    <ul class="contact-list">
+      <li>
+        <a href="mailto:esyannani@gmail.com">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </span>
+          <span><small>Email</small>esyannani@gmail.com</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://github.com/hannoui" target="_blank" rel="noopener">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          </span>
+          <span><small>GitHub</small>github.com/hannoui</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/aiesyah-hannani-1b0b4b1b6/" target="_blank" rel="noopener">
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.66 4.8 6.13V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.92 1.3-1.92 2.63V21h-4V9.75Z"/></svg>
+          </span>
+          <span><small>LinkedIn</small>Aiesyah Hannani</span>
+        </a>
+      </li>
+    </ul>
   </section>
 
-  <footer>
+  </main>
+
+  <footer class="site-footer">
     <p>© 2026 Aiesyah Hannani. All Rights Reserved.</p>
   </footer>
 
